@@ -32,7 +32,7 @@ I'm a DevOps engineer experienced with Terraform, AWS, GitHub Actions, and shell
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 
 ### Latest Blog Posts
-
+- [Upgrading RDS MySQL from 8.0 to 8.4 behind RDS Proxy](https://dev.to/gokcedemirdurkut/upgrading-rds-mysql-from-80-to-84-behind-rds-proxy-1g3m)
 - [Why Your Nginx Security Headers Disappear](https://dev.to/gokcedemirdurkut/nginx-addheader-inheritance-the-silent-security-header-killer-p0f)
 - [Preventing Silent ECS Deployment Failures with Circuit Breaker](https://dev.to/gokcedemirdurkut/preventing-silent-ecs-deployment-failures-with-circuit-breaker-2k5j)
 - [Deploying AWS ParallelCluster Service for HPC Workloads](https://dev.to/gokcedemirdurkut/deploying-and-customizing-aws-parallelcluster-service-pcs-for-hpc-workloads-km1)
