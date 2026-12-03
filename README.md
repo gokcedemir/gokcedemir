@@ -18,6 +18,8 @@ I also mentor female university students in tech, helping them grow their skills
 
 ### ✍️ Latest Blog Posts
 
+- [Trivy vs AWS Security Hub: Terraform Misconfiguration Scanning on AWS](https://dev.to/gokcedemirdurkut/trivy-vs-aws-security-hub-terraform-misconfiguration-scanning-on-aws-explained-12en)
+- [Trivy vs Amazon Inspector: Container Image Scanning on AWS](https://dev.to/gokcedemirdurkut/trivy-vs-amazon-inspector-container-image-scanning-on-aws-explained-35bo)
 - [Upgrading RDS MySQL from 8.0 to 8.4 behind RDS Proxy](https://dev.to/gokcedemirdurkut/upgrading-rds-mysql-from-80-to-84-behind-rds-proxy-1g3m)
 - [Why Your Nginx Security Headers Disappear](https://dev.to/gokcedemirdurkut/nginx-addheader-inheritance-the-silent-security-header-killer-p0f)
 - [Preventing Silent ECS Deployment Failures with Circuit Breaker](https://dev.to/gokcedemirdurkut/preventing-silent-ecs-deployment-failures-with-circuit-breaker-2k5j)
