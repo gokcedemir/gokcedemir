@@ -18,6 +18,7 @@ I also mentor female university students in tech, helping them grow their skills
 
 ### ✍️ Latest Blog Posts
 
+- [Why Trivy Found Nothing in My ECS Task Definitions](https://dev.to/gokcedemirdurkut/why-trivy-found-nothing-in-my-ecs-task-definitions-51i0)
 - [Trivy vs AWS Security Hub: Terraform Misconfiguration Scanning on AWS](https://dev.to/gokcedemirdurkut/trivy-vs-aws-security-hub-terraform-misconfiguration-scanning-on-aws-explained-12en)
 - [Trivy vs Amazon Inspector: Container Image Scanning on AWS](https://dev.to/gokcedemirdurkut/trivy-vs-amazon-inspector-container-image-scanning-on-aws-explained-35bo)
 - [Upgrading RDS MySQL from 8.0 to 8.4 behind RDS Proxy](https://dev.to/gokcedemirdurkut/upgrading-rds-mysql-from-80-to-84-behind-rds-proxy-1g3m)
